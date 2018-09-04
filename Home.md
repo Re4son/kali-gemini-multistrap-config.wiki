@@ -4,7 +4,7 @@
 [Gemini-LK](https://github.com/dguidipc/gemini-lk) version of [LK (Little Kernel)](https://github.com/littlekernel/lk/wiki/Introduction)  
   
 ## Kernel:  
-[https://github.com/dguidipc/gemini-android-kernel-3.18](https://github.com/dguidipc/gemini-android-kernel-3.18)  
+[Re4son-Kernel](https://github.com/Re4son/gemini-kali-linux-kernel-3.18) fork of [https://github.com/dguidipc/gemini-android-kernel-3.18](https://github.com/dguidipc/gemini-android-kernel-3.18)  
   
 ## Root filesystem builder:  
 [Multistrap](https://wiki.debian.org/Multistrap)  
