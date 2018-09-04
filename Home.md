@@ -17,7 +17,7 @@ Kali, kali-rolling (http://http.kali.org/kali)
 Gemini, buster (http://gemian.thinkglobally.org/buster) - To be depreciated
 
 Linux / Android integration for hardware support:  
-  
 [https://halium.org/](https://halium.org/)
+  
 ![](https://halium.org/img/architecture.png)  
 We are using lxc instead of chroot  
