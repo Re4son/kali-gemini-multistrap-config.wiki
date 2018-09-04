@@ -19,4 +19,4 @@ Gemini, buster (http://gemian.thinkglobally.org/buster) - To be depreciated
   
 ![](https://halium.org/img/architecture.png)  
   
-### We are using lxc instead of chroot  
+### We are using [lxc containers](https://linuxcontainers.org/) instead of chroot  
