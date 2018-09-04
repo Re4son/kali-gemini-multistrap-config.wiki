@@ -1,6 +1,6 @@
 Welcome to the kali-gemini-multistrap-config wiki!
 
-Project details:
+Kali-Gemini architecture overview:
 
 Bootloader:  
 [LK (Little Kernel)](https://github.com/littlekernel/lk/wiki/Introduction)  
@@ -16,6 +16,6 @@ Apt Repositories:
 Kali, kali-rolling (http://http.kali.org/kali)  
 Gemini, buster (http://gemian.thinkglobally.org/buster) - To be depreciated
 
-Libhybris:
-![](https://halium.org/img/architecture.png) 
-lxc instead of chroot
+Libhybris:  
+![](https://halium.org/img/architecture.png)  
+We are using lxc instead of chroot  
