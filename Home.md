@@ -1,8 +1,7 @@
 # Kali-Gemini architecture overview:
 
 ## Bootloader:  
-[LK (Little Kernel)](https://github.com/littlekernel/lk/wiki/Introduction)  
-[Gemini-LK](https://github.com/dguidipc/gemini-lk)  
+[Gemini-LK](https://github.com/dguidipc/gemini-lk) version of [LK (Little Kernel)](https://github.com/littlekernel/lk/wiki/Introduction)  
   
 ## Kernel:  
 [https://github.com/dguidipc/gemini-android-kernel-3.18](https://github.com/dguidipc/gemini-android-kernel-3.18)  
