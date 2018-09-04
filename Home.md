@@ -19,3 +19,17 @@ Gemini, buster (http://gemian.thinkglobally.org/buster) - To be depreciated
 ![](https://halium.org/img/architecture.png)  
   
 ### We are using [lxc containers](https://linuxcontainers.org/) instead of chroot  
+  
+## Display Manager:  
+[Simple Desktop Display Manager (SDDM)](https://github.com/sddm/sddm/) for better HiDPI support
+
+## Desktop Environment:  
+Lightweight Qt Desktop Environment (LXQt) for its light weight and HiDPI support  
+  
+## Standard Packages:  
+Kali: kali-defaults kali-menu desktop-base kali-linux-top10 kali-root-login <standard lxqt environment>
+Gemini: hybris-usb lxc-android libhybris drihybris glamor-hybris xserver-xorg-video-hwcomposer pulseaudio-module-droid libpulse0 pulseaudio ofono repowerd xss-lock gemian-lock gemian-leds cmst connman-plugin-suspend-wmtwifi  
+  
+## Users:  
+kali/kali  
+root/toor  
