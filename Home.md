@@ -1,9 +1,8 @@
+# Kali-Gemini architecture overview:  
 ![](https://re4son-kernel.com/wp-content/uploads/Kali-Gem-sddm.jpg)  
   
 ## Status
 This project is currently an unsupported "Technology Preview", i.e. it is a fully working prototype but not ready for series production as the efforts required for maintenance and support is not sustainable.  
-  
-# Kali-Gemini architecture overview:  
   
 ## HW Overview  
 ![](https://re4son-kernel.com/wp-content/uploads/Gemini-HW-Overview.png)  
