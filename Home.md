@@ -12,6 +12,9 @@ Multiboot - any 1,2, or 3 of the following: Android, rooted Android, Sailfish, D
   
 ## Bootloader:  
 [Gemini-LK](https://github.com/dguidipc/gemini-lk) version of [LK (Little Kernel)](https://github.com/littlekernel/lk/wiki/Introduction)  
+
+## Partitions (Example)  
+![](https://re4son-kernel.com/wp-content/uploads/Gemini-Partitions.png)  
   
 ## Kernel:  
 [Re4son-Kernel](https://github.com/Re4son/gemini-kali-linux-kernel-3.18) fork of [https://github.com/dguidipc/gemini-android-kernel-3.18](https://github.com/dguidipc/gemini-android-kernel-3.18)  
