@@ -1,6 +1,8 @@
 ![](https://re4son-kernel.com/wp-content/uploads/Kali-Gem-sddm.jpg)  
 
-## Kali-Gemini architecture overview:
+# Kali-Gemini architecture overview:  
+  
+## HW Overview  
 ![](https://re4son-kernel.com/wp-content/uploads/Gemini-HW-Overview.png)  
   
 ## Operating Systems:
