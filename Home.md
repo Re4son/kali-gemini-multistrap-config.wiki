@@ -1,5 +1,11 @@
-# Kali-Gemini architecture overview:
+![](https://re4son-kernel.com/wp-content/uploads/Kali-Gem-sddm.jpg)  
 
+## Kali-Gemini architecture overview:
+![](https://re4son-kernel.com/wp-content/uploads/Gemini-HW-Overview.png)  
+  
+## Operating Systems:
+Multiboot - any 1,2, or 3 of the following: Android, rooted Android, Sailfish, Debian, Kali Linux  
+  
 ## Bootloader:  
 [Gemini-LK](https://github.com/dguidipc/gemini-lk) version of [LK (Little Kernel)](https://github.com/littlekernel/lk/wiki/Introduction)  
   
