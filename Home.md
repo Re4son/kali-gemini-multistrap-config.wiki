@@ -35,7 +35,7 @@ Gemini, buster (http://gemian.thinkglobally.org/buster) - To be depreciated
 Lightweight Qt Desktop Environment (LXQt) for its light weight and HiDPI support  
   
 ## Standard Packages:  
-Kali: kali-defaults kali-menu desktop-base kali-linux-top10 kali-root-login <standard lxqt environment>
+Kali: kali-defaults kali-menu desktop-base kali-linux-top10 kali-root-login <standard lxqt environment>  
 Gemini: hybris-usb lxc-android libhybris drihybris glamor-hybris xserver-xorg-video-hwcomposer pulseaudio-module-droid libpulse0 pulseaudio ofono repowerd xss-lock gemian-lock gemian-leds cmst connman-plugin-suspend-wmtwifi  
   
 ## Users:  
