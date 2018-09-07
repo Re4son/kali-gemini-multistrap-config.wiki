@@ -6,6 +6,10 @@ This project is currently an unsupported "Technology Preview", i.e. it is a full
   
 ## HW Overview  
 ![](https://re4son-kernel.com/wp-content/uploads/Gemini-HW-Overview.png)  
+
+MediaTek Deca Core Helio, either the X25 or X27 chipset  
+CPU: 2x Cortex A72 @2.6GHz, 4x Cortex A53 @2.0GHz, 4x Cortex A53 @1.6GHz,  
+GPU: ARM Mali T880 MP4 @875MHz  
   
 ## Operating Systems:
 Multiboot - any 1,2, or 3 of the following: Android, rooted Android, Sailfish, Debian, Kali Linux  
