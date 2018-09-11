@@ -28,7 +28,7 @@ Multiboot - any 1,2, or 3 of the following: Android, rooted Android, Sailfish, D
   
 ## Apt repositories:  
 Kali, kali-rolling (http://http.kali.org/kali)  
-Re4son, kali-gem (http://http.re4son-kernel/re4son)
+Re4son, kali-gem (http://http.re4son-kernel.com/re4son)
 
 ## Linux / Android integration for hardware support:  
 [https://halium.org/](https://halium.org/)
