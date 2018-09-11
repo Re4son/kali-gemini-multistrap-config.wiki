@@ -36,6 +36,9 @@ Re4son, kali-gem (http://http.re4son-kernel/re4son)
 ![](https://halium.org/img/architecture.png)  
   
 ### We are using [lxc containers](https://linuxcontainers.org/) instead of chroot  
+### Linux Android conflicts:
+* Linux UID/GID must aviod clashing with Android UID's & GID's defined in 
+[android_filesystem_config.h](https://android.googlesource.com/platform/system/core/+/master/libcutils/include/private/android_filesystem_config.h)
   
 ## Display Manager:  
 [Simple Desktop Display Manager (SDDM)](https://github.com/sddm/sddm/) for better HiDPI support
