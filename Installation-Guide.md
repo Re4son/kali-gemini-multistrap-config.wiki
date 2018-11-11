@@ -5,9 +5,9 @@
 * To flash a new Gemini with rooted Android and Kali Linux requires only 4 steps:  
 1. Download and extract the Kali-Gem firmware archive, which includes everything to setup the gemini with the following partition table:
    
-`        1. Android (rooted) 16 GB  `
-`        2. Kali Linux 40 GB  `
-`        3. Empty `  
+`        1. Android (rooted) 16 GB
+        2. Kali Linux 40 GB
+        3. Empty`  
 2. Download, install, and run the SP Flash tool  
 3. Backup the current NVRAM partition  
 4. Flash the Kali-Gem firmware  
