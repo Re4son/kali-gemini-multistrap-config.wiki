@@ -68,7 +68,7 @@ gemini / gemini
 * Set “Turn off monitor(s) when lid is closed”: Applications -> Preferences -> LXQT settings -> Power Management  
 * Wifi Setup: Applications -> Usual applications -> Internet -> Conman UI Setup  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/kali-gem_connman.png)
-* “bluetoothctl” to setup a mouse  
+* Run “bluetoothctl” on the command line to setup a mouse  
 * This image comes with Kali Linux Top10 pre-installed, run “apt update && apt install kali-linux-full”  
   
 ### 7. Finish Android rooting process:  
