@@ -1,4 +1,5 @@
 # Kali-Gem Installation Guide  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/2018.11-Kali-Gem_medium.jpg)
   
 * The Gemini PDA is an Android smartphone with a keyboard and allows the installation of three operating systems side-by-side (currently any three of the following: Android, Sailfish, Debian, Kali Linux).  
 * Operating systems aren't installed but flashed using the Smart Phone Flash tool provided by Mediatek.
