@@ -38,8 +38,8 @@ The provided flash tool is already configured for your Gemini. To create a backu
   
 ### 4. Flashing the Kali Linux Firmware:  
 * Use the “choose” button as in the following screenshot to load the scatter file that you will find inside the downloaded and extracted firmware folder. In particular:  
-* * “Download-Agent” should be set to the file MTK_AllInOne_DA.bin, which is located in the FlashToolWindows or FlashToolLinux folder.  
-* * “Scatter-loading file” should be set to the specific scatter file of the firmware that was customised for the Kali-Gem built, which is located in the firmware folder.
+    * “Download-Agent” should be set to the file MTK_AllInOne_DA.bin, which is located in the FlashToolWindows or FlashToolLinux folder.  
+    * “Scatter-loading file” should be set to the specific scatter file of the firmware that was customised for the Kali-Gem built, which is located in the firmware folder.
 * Select the “Firmware Upgrade” option from the drop down menu. This will automatically select all the partitions in the table.  
 * Your screen should look like the following screenshot:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Partitions-Full-Firmware.png)
