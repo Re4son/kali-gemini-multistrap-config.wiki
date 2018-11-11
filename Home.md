@@ -1,5 +1,5 @@
 # Kali-Gemini architecture overview:  
-![](https://re4son-kernel.com/wp-content/uploads/Kali-Gem-sddm.jpg)  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/2018.11-Kali-Gem_medium.jpg) 
   
 ## Status
 This project is currently an unsupported "Technology Preview", i.e. it is a fully working prototype but not ready for series production as the efforts required for maintenance and support is not sustainable.  
@@ -53,3 +53,5 @@ Gemini: hybris-usb lxc-android libhybris drihybris glamor-hybris xserver-xorg-vi
 ## Users:  
 kali/kali  
 root/toor  
+
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/kali-gem_desktop.png)
