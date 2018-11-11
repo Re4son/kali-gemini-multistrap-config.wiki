@@ -5,9 +5,10 @@
 * To flash a new Gemini with rooted Android and Kali Linux requires only 4 steps:  
 1. Download and extract the Kali-Gem firmware archive, which includes everything to setup the gemini with the following partition table:
    
-`        1. Android (rooted) 16 GB
-        2. Kali Linux 40 GB
-        3. Empty`  
+    1. Android (rooted) 16 GB  
+    2. Kali Linux 40 GB  
+    3. Empty  
+    
 2. Download, install, and run the SP Flash tool  
 3. Backup the current NVRAM partition  
 4. Flash the Kali-Gem firmware  
@@ -26,8 +27,8 @@ If you have already a linux partition that is at least 6GB, you can write the im
 * Allow the installation to complete by clicking “Yes” when asked to make changes.  
 * Now that the drivers have been installed, you can download the latest Windows flash tool:  
 [Windows Flash Tool](http://support.planetcom.co.uk/download/FlashToolWindows.zip)  
-* Once downloaded the Windows FlashTool, please unzip it to reveal the FlashToolWindows folder.  
-* Next, run the flash tool by double clicking on flash_tool (flash_tool.exe) file in the FlashToolWindows folder.  
+* Unzip the downloaded Windows FlashTool.  
+* Next, run the flash tool by double clicking on flash_tool.exe in the FlashToolWindows folder.  
 
 ### 3. Back up the current NVRAM partition  
 Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number. If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
@@ -74,8 +75,6 @@ gemini / gemini
 Run the pre-installed “Magisk Manager” to complete the rooting process.  
   
 ### 8.Backing up the Kali Linux root partition:  
-The current version of Kali-Gem relies on third party repositories for essential libraries that are not perfectly in sync with the Kali Linux release schedule, which could break the GUI.  
-Best to only run “apt full-upgrade” when it’s been tested and after having backed up the rootfs partition.  
 To create a backup of your rootfs partition, just click on the “Readback” tab in the flash tool and then on the Add button. A row will appear in the table as in the following screenshot:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Image-Backup-1.png)  
   
@@ -92,4 +91,4 @@ Connect the Gemini and turn it on by pressing “OK”
   
 
 ### That's all
-Please join us in the Kali Forums to keep in touch.
+Please keep in touch by joining us in the [Kali Forums](https://forums.kali.org/).
