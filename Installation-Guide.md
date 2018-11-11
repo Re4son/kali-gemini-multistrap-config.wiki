@@ -43,10 +43,10 @@ The provided flash tool is already configured for your Gemini. To create a backu
 * Select the “Firmware Upgrade” option from the drop down menu. This will automatically select all the partitions in the table.  
 * Your screen should look like the following screenshot:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Partitions-Full-Firmware.png)
-To start the flashing process, just click the big “Download” button, connect your Gemini to your PC and restart the Gemini by pressing the “Esc” button.  
-Once booting, the flash tool will detect the unit and will start flashing the device with the selected firmware.
-The following screenshot shows a successfully completed flashing process:  
-<tbd>  
+* To start the flashing process, just click the big “Download” button, connect your Gemini to your PC and restart the Gemini by pressing the “Esc” button.  
+* Once booting, the flash tool will detect the unit and will start flashing the device with the selected firmware.
+* The following screenshot shows a successfully completed flashing process:  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Flashing-Success.png)  
   
 ### 5. Boot notes
 The multi-boot mechanism works as follows.
