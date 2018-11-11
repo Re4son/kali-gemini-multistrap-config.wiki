@@ -13,18 +13,20 @@ If you have already a linux partition that is at least 6GB, you can write the im
  The following steps detail a complete reflash.  
   
 ### 2. Download and install the Flash Tool:  
-You can find the latest drivers here: [Windows Flash Tool Drivers](http://support.planetcom.co.uk/download/FlashToolDrivers.zip)  
-Once downloaded, unzip the archive. You will find a folder called FlashToolDrivers, open the folder and double click on the Install (install.bat) file. Allow the installation to complete by clicking “Yes” when asked to make changes.  
-Now that the drivers have been installed, you can download the latest Windows flash tool:  
+* You can find the latest drivers here: [Windows Flash Tool Drivers](http://support.planetcom.co.uk/download/FlashToolDrivers.zip)  
+* Once downloaded, unzip the archive  
+* You will find a folder called FlashToolDrivers, open the folder and double click on the Install (install.bat) file.   
+* Allow the installation to complete by clicking “Yes” when asked to make changes.  
+* Now that the drivers have been installed, you can download the latest Windows flash tool:  
 [Windows Flash Tool](http://support.planetcom.co.uk/download/FlashToolWindows.zip)  
-Once downloaded the Windows FlashTool, please unzip it to reveal the FlashToolWindows folder.  
-Next, run the flash tool by double clicking on flash_tool (flash_tool.exe) file in the FlashToolWindows folder.  
+* Once downloaded the Windows FlashTool, please unzip it to reveal the FlashToolWindows folder.  
+* Next, run the flash tool by double clicking on flash_tool (flash_tool.exe) file in the FlashToolWindows folder.  
 
 ### 3. Back up the current NVRAM partition  
 Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number. If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
   
-The provided flash tool is already configured for your Gemini. To create a backup of your NVRAM partition, just click on the “Readback” tab and then on the Add button. A row will appear in the table as in the following screenshot.  
-<tbd>  
+The provided flash tool is already configured for your Gemini. To create a backup of your NVRAM partition, just click on the “Readback” tab and then on the Add button. A row will appear in the table as in the following screenshot:  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/NVRAM-Backup-1.png)  
   
 ### 4. Flashing the Kali Linux Firmware:  
 Use the “choose” button as in the following screenshot to load the scatter file that you will find inside the downloaded firmware. In particular:  
