@@ -1,7 +1,7 @@
 ### Information: 
 Kali: [www.kali.org](www.kali.org)  
 Gemini: [https://geminiplanet.com](https://geminiplanet.com)  
-Planet Computers: [planetcom.co.uk](planetcom.co.uk)  
+Planet Computers: [planetcom.co.uk](https://planetcom.co.uk)  
 Planet Computers Developers Forum: [https://developer.planetcom.co.uk/forumdisplay.php?fid=1](https://developer.planetcom.co.uk/forumdisplay.php?fid=1)  
 Gemian: [http://gemian.thinkglobally.org](http://gemian.thinkglobally.org)  
 Gemian Wiki: [https://github.com/gemian/gemini-keyboard-apps/wiki](https://github.com/gemian/gemini-keyboard-apps/wiki)  
