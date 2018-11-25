@@ -3,8 +3,8 @@
   
 * The Gemini PDA is an Android smartphone with a keyboard and allows the installation of three operating systems side-by-side (currently any three of the following: Android, Sailfish, Debian, Kali Linux).  
 * Operating systems aren't installed but flashed using the Smart Phone Flash tool provided by Mediatek.
-* To flash a new Gemini with rooted Android and Kali Linux requires only 4 steps:  
-1. Download and extract the Kali-Gem firmware archive, which includes everything to setup the gemini with the following partition table:
+* To flash a new Gemini PDA with rooted Android and Kali Linux requires only 4 steps:  
+1. Download and extract the Kali-Gem firmware archive, which includes everything to setup the Gemini with the following partition table:
    
     1. Android (rooted) 16 GB  
     2. Kali Linux 40 GB  
