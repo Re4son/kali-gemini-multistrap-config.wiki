@@ -18,6 +18,7 @@
 ### 1. Download and extract the Kali-Gem firmware folder available here:  
 tbd  
 The folder contains all files required for a complete re-flash of the Gemini PDA with bootloader, a rooted Android partition and Kali-Linux.  
+  
 _Note: If you would like a different partition layout then follow the MediaTek guide [here](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide). Make sure that the linux partition is at least 6GB.  
 With a linux partition created, you can write the image file “linux_root.img” straight into it. Don’t forget to flash the corresponding linux kernel image “linux_boot.img”._  
   
@@ -27,11 +28,11 @@ The following steps detail a complete re-flash.
 * You can find the latest drivers here: [Windows Flash Tool Drivers](http://support.planetcom.co.uk/download/FlashToolDrivers.zip)  
 * Once downloaded, unzip the archive  
 * You will find a folder called FlashToolDrivers, open the folder and double click on the Install (install.bat) file.   
-* Allow the installation to complete by clicking “Yes” when asked to make changes.  
+* Let the installation run and choose “Yes” when asked to make changes.  
 * Now that the drivers have been installed, you can download the latest Windows flash tool:  
 [Windows Flash Tool](http://support.planetcom.co.uk/download/FlashToolWindows.zip)  
-* Unzip the downloaded Windows FlashTool.  
-* Next, run the flash tool by double clicking on flash_tool.exe in the FlashToolWindows folder.  
+* Unzip the downloaded zip file containing the Windows FlashTool directory.  
+* Next, run "flash_tool.exe" in the FlashToolWindows folder.  
 
 ### 3. Back up the current NVRAM partition  
 Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number.  
