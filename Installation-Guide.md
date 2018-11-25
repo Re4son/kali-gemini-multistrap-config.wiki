@@ -32,9 +32,11 @@ If you have already a linux partition that is at least 6GB, you can write the im
 * Next, run the flash tool by double clicking on flash_tool.exe in the FlashToolWindows folder.  
 
 ### 3. Back up the current NVRAM partition  
-Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number. If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
+Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number.  
+If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
   
-The provided flash tool is already configured for your Gemini. To create a backup of your NVRAM partition, just click on the “Readback” tab and then on the Add button. A row will appear in the table as in the following screenshot:  
+The provided flash tool is already configured for your Gemini. To create a backup of your NVRAM partition, just got to the “Readback” tab and click on the "Add" button.  
+A row will appear in the table as in the following screenshot:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/NVRAM-Backup-1.png)  
   
 ### 4. Flashing the Kali Linux Firmware:  
