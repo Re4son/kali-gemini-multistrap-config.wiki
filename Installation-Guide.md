@@ -49,19 +49,19 @@ A row will appear in the table as in the following screenshot:
 * Select the “Firmware Upgrade” option from the drop down menu. This will automatically select all the partitions in the table.  
 * Your screen should look like the following screenshot:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Partitions-Full-Firmware.png)
-* To start the flashing process, just click the big “Download” button, connect your Gemini to your PC and restart the Gemini by pressing the “Esc” button.  
+* To start the flashing process, just click on the big “Download” button, connect your Gemini to your PC and power-on the Gemini by pressing the “Esc” button for about a second or two.  
 * Once booting, the flash tool will detect the unit and will start flashing the device with the selected firmware.
 * The following screenshot shows a successfully completed flashing process:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Flashing-Success.png)  
   
 ### 5. Boot notes
-The multi-boot mechanism works as follows.
-Starting from a switched OFF Gemini, press the Esc (On) key to start the unit until the Gemini vibrates. Once you feel the vibration you can choose the boot mode by pressing the following key combination:  
+The multi-boot mechanism works as follows:  
+Starting from a switched off Gemini, press the Esc (On) key to start the unit until the Gemini vibrates. Once you feel the vibration you can choose the boot mode by pressing the following key combination:  
   
 * Boot 1 (Android) : Default booting option when no keys or buttons are pressed.  
 * Recovery Mode: Esc (On) is pressed. This will always boot into recovery mode.  
-* Boot 2 (Kali Linux): Silver right-end side button is pressed.  
-* Boot 3 (N/A): Both Esc(On) key and silver right-end side button are pressed at the same time.  
+* Boot 2 (Kali Linux): Silver button on the right hand side of the device is pressed.  
+* Boot 3 (N/A): Both Esc(On) key and silver button on the right hand side of the device are pressed at the same time.  
 Keep the keys/buttons pressed until the screen turns ON  
   
 ### 6. Logging in for the first time:  
