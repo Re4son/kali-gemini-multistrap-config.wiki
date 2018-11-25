@@ -2,7 +2,7 @@
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/2018.11-Kali-Gem_medium.jpg) 
   
 ## Status
-This project is currently an unsupported "Technology Preview", i.e. it is a fully working prototype but not ready for series production as the efforts required for maintenance and support is not sustainable.  
+This project is currently an unsupported "Technology Preview", i.e. it is a fully working image but some quirks may still pop up. 
   
 ## HW Overview  
 ![](https://re4son-kernel.com/wp-content/uploads/Gemini-HW-Overview.png)  
