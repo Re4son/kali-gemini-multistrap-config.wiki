@@ -16,7 +16,7 @@
   
 
 ### 1. Download and extract the Kali-Gem firmware folder available here:  
-<tbd>  
+tbd  
 The folder contains all files required for a refresh of the Gemini PDA but a complete re-flash may not be required to install Kali Linux.  
 If you have already a linux partition that is at least 6GB, you can write the image file “linux_root.img” straight into it. Don’t forget to flash the corresponding linux kernel image “linux_boot.img”.  
  The following steps detail a complete reflash.  
