@@ -18,8 +18,8 @@
 ### 1. Download and extract the Kali-Gem firmware folder available here:  
 tbd  
 The folder contains all files required for a complete re-flash of the Gemini PDA with bootloader, a rooted Android partition and Kali-Linux.  
-_Note: If you would like a different partition layout then follow the MediaTek guide [here](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide). Make sure that the linux partition is at least 6GB.  _
-_With a linux partition created, you can write the image file “linux_root.img” straight into it. Don’t forget to flash the corresponding linux kernel image “linux_boot.img”._  
+_Note: If you would like a different partition layout then follow the MediaTek guide [here](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide). Make sure that the linux partition is at least 6GB.  
+With a linux partition created, you can write the image file “linux_root.img” straight into it. Don’t forget to flash the corresponding linux kernel image “linux_boot.img”._  
   
 The following steps detail a complete re-flash.  
   
