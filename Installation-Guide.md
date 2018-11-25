@@ -22,7 +22,7 @@ The folder contains all files required for a complete re-flash of the Gemini PDA
 _Note: If you would like a different partition layout then follow the MediaTek guide [here](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide). Make sure that the linux partition is at least 6GB.  
 With a linux partition created, you can write the image file “linux_root.img” straight into it. Don’t forget to flash the corresponding linux kernel image “linux_boot.img”._  
   
-The following steps detail a complete re-flash.  
+The following steps detail a complete re-flash of a Gemini x27 with a Windows PC.  
   
 ### 2. Download and install the drivers and Flash Tool:  
 * You can find the latest drivers here: [Windows Flash Tool Drivers](http://support.planetcom.co.uk/download/FlashToolDrivers.zip)  
