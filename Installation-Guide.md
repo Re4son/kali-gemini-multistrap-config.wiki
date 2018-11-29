@@ -34,7 +34,7 @@ The following steps detail a complete re-flash of a Gemini x27 with a Windows PC
 * Unzip the downloaded zip file containing the Windows FlashTool directory.  
 * Next, run "flash_tool.exe" in the FlashToolWindows folder.  
 
-### 3. Back up the current NVRAM partition  
+### 3. Backup the current NVRAM partition  
 Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number.  
 If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
   
@@ -48,7 +48,7 @@ A row will appear in the table as in the following screenshot:
 To back up the NVRAM partition, just click the "Read Back" button, connect your Gemini to your PC and power-on the Gemini by pressing the “Esc” button for about a second or two. The flash tool will detect the unit and back up the partition.  
   
   
-### 4. Flashing the Kali Linux Firmware:  
+### 4. Flash the Kali Linux Firmware:  
 * Click on the "Download" tab
 * Choose the "Scatter-loading file" by pressing the “choose” button as in the following screenshot and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder.  
 Ensure that the other settings match the folling:  
