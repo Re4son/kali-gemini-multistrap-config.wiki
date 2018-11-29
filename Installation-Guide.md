@@ -39,7 +39,7 @@ Before flashing the device with a different firmware it is a good idea to backup
 If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
   
 The provided flash tool is already configured for your Gemini.  
-To create a backup of your NVRAM partition, first select the "scatter-loading file" by pressing the “choose” button and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder.  
+To create a backup of your NVRAM partition, first select the "Scatter-loading file" by pressing the “choose” button and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder.  
 You should now see a partitional table similar to this one:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Partitions-Full-Firmware.png)  
 Next go to the “Readback” tab and click on the "Add" button.  
