@@ -49,7 +49,8 @@ To back up the NVRAM partition, just click the "Read Back" button, connect the G
   
   
 ### 4. Flashing the Kali Linux Firmware:  
-* Choose the "scatter-loading file" by pressing the “choose” button as in the following screenshot and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder.  
+* Click on the "Download" tab
+* Choose the "Scatter-loading file" by pressing the “choose” button as in the following screenshot and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder.  
 Ensure that the other settings match the folling:  
     * “Download-Agent” should be set to the file MTK_AllInOne_DA.bin, which is located in the FlashToolWindows or FlashToolLinux folder.  
     * “Scatter-loading file” should be set to the specific scatter file of the firmware that was customized for the Kali-Gem built, which is located in the firmware folder.
