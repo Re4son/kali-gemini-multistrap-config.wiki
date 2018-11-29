@@ -38,12 +38,16 @@ The following steps detail a complete re-flash of a Gemini x27 with a Windows PC
 Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number.  
 If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
   
-The provided flash tool is already configured for your Gemini. To create a backup of your NVRAM partition, just got to the “Readback” tab and click on the "Add" button.  
+The provided flash tool is already configured for your Gemini. To create a backup of your NVRAM partition, first select the "scatter-loading file" by pressing the “choose” button as in the following screenshot and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder. You should now see a partitional table similar to this one:  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/Gemini-Partitions-Full-Firmware.png)  
+Next go to the “Readback” tab and click on the "Add" button.  
 A row will appear in the table as in the following screenshot:  
-![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/NVRAM-Backup-1.png)  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/NVRAM-Backup-1.png)
+To back up the NVRAM partition, just click the "Read Back" button, connect the Gemini to your computer via the USB cable and press the "On" button briefly. The flash tool will detect the unit and back up the partition.
+  
   
 ### 4. Flashing the Kali Linux Firmware:  
-* Choose the "scatter-loading file" by pressing the “choose” button as in the following screenshot and select the scatter file inside the downloaded and extracted firmware folder.  
+* Choose the "scatter-loading file" by pressing the “choose” button as in the following screenshot and select "Gemini_x27_A20GB_L36GB_Multi_Boot.txt" inside the downloaded and extracted firmware folder.  
 Ensure that the other settings match the folling:  
     * “Download-Agent” should be set to the file MTK_AllInOne_DA.bin, which is located in the FlashToolWindows or FlashToolLinux folder.  
     * “Scatter-loading file” should be set to the specific scatter file of the firmware that was customized for the Kali-Gem built, which is located in the firmware folder.
