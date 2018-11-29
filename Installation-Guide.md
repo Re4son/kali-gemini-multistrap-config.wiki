@@ -45,7 +45,7 @@ You should now see a partitional table similar to this one:
 Next go to the “Readback” tab and click on the "Add" button.  
 A row will appear in the table as in the following screenshot:  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/NVRAM-Backup-1.png)  
-To back up the NVRAM partition, just click the "Read Back" button, connect the Gemini to your computer via the USB cable and press the "On" button briefly. The flash tool will detect the unit and back up the partition.  
+To back up the NVRAM partition, just click the "Read Back" button, connect your Gemini to your PC and power-on the Gemini by pressing the “Esc” button for about a second or two. The flash tool will detect the unit and back up the partition.  
   
   
 ### 4. Flashing the Kali Linux Firmware:  
