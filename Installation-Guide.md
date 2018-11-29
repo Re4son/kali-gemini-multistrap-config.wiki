@@ -74,8 +74,8 @@ Keep the keys/buttons pressed until the screen turns ON
   
 ### 6. Logging in for the first time:  
 Default username/password:  
-root / toor
-gemini / gemini
+root / toor  
+kali / kali
 * Open terminal, change passwords and run sudo dpkg-reconfigure locales to adjust the settings according to your region  
 * LXQT Regionals: Applications -> Preferences -> LXQT settings -> Locale  
 * Default Applications: Applications -> Preferences -> LXQT settings -> Session Settings  
