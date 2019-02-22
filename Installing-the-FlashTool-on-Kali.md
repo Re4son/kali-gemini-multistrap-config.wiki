@@ -1,5 +1,3 @@
-# The installation of the SP Flash Tool on Kali Linux is straight forward:  
-
 1. Install dependencies  
 2. Compile SP Flash Tool  
 3. Add udev rules  
@@ -33,5 +31,7 @@ Restart udev:
 ## 4. run flash_tool.sh  
 `cd Lib`  
 `sudo ./flash_tool.sh`  
+  
 ![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/SP-FlashTool.png)  
+  
 ### Happy flashing
