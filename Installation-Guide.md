@@ -22,9 +22,10 @@ The folder contains all files required for a complete re-flash of the Gemini PDA
 _Note: If you would like a different partition layout then follow the official flashing guide [here](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide). Make sure that the linux partition is at least 6GB.  
 With a linux partition created, you can write the image file “linux_root.img” straight into it. Don’t forget to flash the corresponding linux kernel image “linux_boot.img”._  
   
-The following steps detail a complete re-flash of a Gemini x27 with a Windows PC.  
+The following steps detail a complete re-flash of a Gemini x27.  
   
-### 2. Download and install the drivers and Flash Tool:  
+### 2. Download and install the drivers and Flash Tool:
+### Windows:  
 * You can find the latest drivers here: [Windows Flash Tool Drivers](http://support.planetcom.co.uk/download/FlashToolDrivers.zip)  
 * Once downloaded, unzip the archive  
 * You will find a folder called FlashToolDrivers, open the folder and double click on the Install (install.bat) file.   
@@ -33,7 +34,11 @@ The following steps detail a complete re-flash of a Gemini x27 with a Windows PC
 [Windows Flash Tool](http://support.planetcom.co.uk/download/FlashToolWindows.zip)  
 * Unzip the downloaded zip file containing the Windows FlashTool directory.  
 * Next, run "flash_tool.exe" in the FlashToolWindows folder.  
-
+  
+### Linux  
+Refer to this page for an installation guide on Kali Linux:  
+[https://github.com/Re4son/kali-gemini-multistrap-config/wiki/Installing-the-FlashTool-on-Kali](https://github.com/Re4son/kali-gemini-multistrap-config/wiki/Installing-the-FlashTool-on-Kali)  
+  
 ### 3. Backup the current NVRAM partition  
 Before flashing the device with a different firmware it is a good idea to backup the current NVRAM partition. This partition stores key information for your Gemini, including the IMEI number.  
 If it gets lost or damaged, your Gemini will not be able to take or receive calls.  
