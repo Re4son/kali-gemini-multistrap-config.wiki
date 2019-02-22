@@ -14,7 +14,7 @@
 `mv flash_tool Lib`  
 
 ## 3. Add udev rules  
-We don't want the ModemManager to leave the port alone when connecting the Gemini so we blacklist the device  
+We want the ModemManager to leave the port alone when connecting the Gemini so we blacklist the device  
 `sudo echo 'ATTRS{idVendor}=="0e8d", ENV{ID_MM_DEVICE_IGNORE}="1"' > /etc/udev/rules.d/20-mm-blacklist-mtk.rules`  
 `sudo echo 'ATTRS{idVendor}=="6000", ENV{ID_MM_DEVICE_IGNORE}="1"' >> /etc/udev/rules.d/20-mm-blacklist-mtk.rules`  
   
