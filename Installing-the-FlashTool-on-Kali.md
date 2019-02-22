@@ -1,12 +1,12 @@
 1. Install dependencies  
-2. Compile SP Flash Tool  
+2. Compile the SP Flash Tool  
 3. Add udev rules  
 4. run flash_tool.sh  
   
 ## 1. Install dependencies  
 `sudo apt install libusb-dev libqtwebkit4 qt4-dev-tools libqtwebkit-dev`  
 
-## 2. Compile SP Flash Tool  
+## 2. Compile the SP Flash Tool  
 `git clone https://github.com/dguidipc/SP-Flash-Tool-src`  
 `cd SP-Flash-Tool-src`  
 `qmake`  
