@@ -33,5 +33,5 @@ Restart udev:
 ## 4. run flash_tool.sh  
 `cd Lib`  
 `sudo ./flash_tool.sh`  
-  
+![](https://github.com/Re4son/kali-gemini-multistrap-config/raw/pictures/SP-FlashTool.png)  
 ### Happy flashing
