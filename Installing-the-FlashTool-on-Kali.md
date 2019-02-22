@@ -9,16 +9,16 @@
 `sudo apt install libusb-dev libqtwebkit4 qt4-dev-tools libqtwebkit-dev`
 
 ## 2. Compile SP Flash Tool
-`git clone https://github.com/dguidipc/SP-Flash-Tool-src`
-`cd SP-Flash-Tool-src`
-`qmake`
-`make`
-`mv flash_tool Lib`
+`git clone https://github.com/dguidipc/SP-Flash-Tool-src
+cd SP-Flash-Tool-src
+qmake
+make
+mv flash_tool Lib`
 
 ## 3. Add udev rules  
 We don't want the ModemManager to leave the port alone when connecting the Gemini so we blacklist the device  
-`sudo echo 'ATTRS{idVendor}=="0e8d", ENV{ID_MM_DEVICE_IGNORE}="1"' > /etc/udev/rules.d/20-mm-blacklist-mtk.rules`
-`sudo echo 'ATTRS{idVendor}=="6000", ENV{ID_MM_DEVICE_IGNORE}="1"' >> /etc/udev/rules.d/20-mm-blacklist-mtk.rules`
+`sudo echo 'ATTRS{idVendor}=="0e8d", ENV{ID_MM_DEVICE_IGNORE}="1"' > /etc/udev/rules.d/20-mm-blacklist-mtk.rules
+sudo echo 'ATTRS{idVendor}=="6000", ENV{ID_MM_DEVICE_IGNORE}="1"' >> /etc/udev/rules.d/20-mm-blacklist-mtk.rules`
 
 You ModemManager may be configured to ignore the blacklist and it probably is so we have to change the configuration from "STRICT" to "PARANOID", which is the same except that PARANOID applies blacklists.
 Check if your ModemManager is started with the filter-policy "strict", i.e.
